@@ -1,0 +1,29 @@
+<CodeBlock language="json" editable>
+{
+  "badgeInfo": [],
+  "members": {}
+}
+</CodeBlock>
+
+<CodeBlock language="json">
+{
+  "badgeInfo": [
+    {
+      "name": "Blossom",
+      "description": "Awarded for participating in community events.",
+      "emoji": "🌸"
+    },
+    {
+      "name": "Loyal Member",
+      "description": "Awarded for being a dedicated community member.",
+      "emoji": "🎀"
+    }
+  ],
+  "members": {
+    "123456789012345678": [
+      "Blossom",
+      "Loyal Member"
+    ]
+  }
+}
+</CodeBlock>
